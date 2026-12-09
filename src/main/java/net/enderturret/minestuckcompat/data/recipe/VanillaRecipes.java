@@ -86,20 +86,6 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 		sourceGristCost(WEATHERED_COPPER_TRAPDOOR).grist(RUST, 2).source(COPPER_TRAPDOOR).build(output);
 		sourceGristCost(OXIDIZED_COPPER_TRAPDOOR).grist(RUST, 3).source(COPPER_TRAPDOOR).build(output);
 
-		//
-
-		// Minestuck doesn't seem to understand smithing recipes, despite having an interpreter for them.
-		// I suspect it's some kind of circular dependency from the smithing template.
-		sourceGristCost(NETHERITE_AXE).source(DIAMOND_AXE).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_HOE).source(DIAMOND_HOE).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_PICKAXE).source(DIAMOND_PICKAXE).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_SHOVEL).source(DIAMOND_SHOVEL).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_SWORD).source(DIAMOND_SWORD).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_HELMET).source(DIAMOND_HELMET).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_CHESTPLATE).source(DIAMOND_CHESTPLATE).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_LEGGINGS).source(DIAMOND_LEGGINGS).source(NETHERITE_INGOT).build(output);
-		sourceGristCost(NETHERITE_BOOTS).source(DIAMOND_BOOTS).source(NETHERITE_INGOT).build(output);
-
 		// Ditto.
 		// (We make these cost 5 diamonds instead of 7 just to make them a bit cheaper to obtain,
 		//  since the high cost seems counterproductive for what is purely visual.)
@@ -125,6 +111,20 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 		sourceGristCost(NETHERITE_UPGRADE_SMITHING_TEMPLATE).grist(BUILD, 1).grist(TAR, 1).source(Items.DIAMOND).multiplier(7).build(output.withConditions(not(modLoaded("ms_extras"))));
 
 		sourceGristCost(ItemTags.DECORATED_POT_SHERDS).source(BRICK).multiplier(4).build(output);
+
+		//
+
+		// Minestuck doesn't seem to understand smithing recipes, despite having an interpreter for them.
+		// I suspect it's some kind of circular dependency from the smithing template.
+		sourceGristCost(NETHERITE_AXE).source(DIAMOND_AXE).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_HOE).source(DIAMOND_HOE).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_PICKAXE).source(DIAMOND_PICKAXE).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_SHOVEL).source(DIAMOND_SHOVEL).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_SWORD).source(DIAMOND_SWORD).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_HELMET).source(DIAMOND_HELMET).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_CHESTPLATE).source(DIAMOND_CHESTPLATE).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_LEGGINGS).source(DIAMOND_LEGGINGS).source(NETHERITE_INGOT).build(output);
+		sourceGristCost(NETHERITE_BOOTS).source(DIAMOND_BOOTS).source(NETHERITE_INGOT).build(output);
 
 		gristCost(GOAT_HORN).grist(CAULK, 5).grist(MERCURY, 10).build(output);
 		gristCost(HEAVY_CORE).grist(BUILD, 96).grist(RUST, 144).build(output);
@@ -284,6 +284,33 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 		combination(MUSIC_DISC_CREATOR_MUSIC_BOX).or().input(MUSIC_DISC_CREATOR).input(ItemTags.AXES).build(output);
 		combination(MUSIC_DISC_PRECIPICE).or().input(MUSIC_DISC_CAT).input(SNOW_BLOCK).build(output);
 
+		// Sherds
+
+		combination(ANGLER_POTTERY_SHERD).or().input(TERRACOTTA).input(FISHING_ROD).build(output);
+		combination(ARCHER_POTTERY_SHERD).or().input(TERRACOTTA).input(BOW).build(output);
+		combination(ARMS_UP_POTTERY_SHERD).or().input(TERRACOTTA).input(ARMOR_STAND).build(output);
+		combination(BLADE_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.SWORDS).build(output);
+		combination(BREWER_POTTERY_SHERD).or().input(TERRACOTTA).input(GLASS_BOTTLE).build(output);
+		combination(BURN_POTTERY_SHERD).or().input(TERRACOTTA).input(FLINT_AND_STEEL).build(output);
+		combination(DANGER_POTTERY_SHERD).or().input(TERRACOTTA).input(GUNPOWDER).build(output);
+		combination(FLOW_POTTERY_SHERD).or().input(TERRACOTTA).input(FLOW_BANNER_PATTERN).build(output);
+		combination(EXPLORER_POTTERY_SHERD).or().input(TERRACOTTA).input(MAP).build(output);
+		// I think this one depicts an iron golem?
+		combination(FRIEND_POTTERY_SHERD).or().input(TERRACOTTA).input(IRON_BLOCK).build(output);
+		combination(GUSTER_POTTERY_SHERD).or().input(TERRACOTTA).input(GUSTER_BANNER_PATTERN).build(output);
+		combination(HEART_POTTERY_SHERD).or().input(TERRACOTTA).input(BEETROOT).build(output);
+		combination(HEARTBREAK_POTTERY_SHERD).or().input(HEART_POTTERY_SHERD).input(ItemTags.SWORDS).build(output);
+		combination(HOWL_POTTERY_SHERD).or().input(TERRACOTTA).input(BONE).build(output);
+		combination(MINER_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.PICKAXES).build(output);
+		combination(MOURNER_POTTERY_SHERD).or().input(TERRACOTTA).input(SCULK_CATALYST).build(output);
+		combination(PLENTY_POTTERY_SHERD).or().input(TERRACOTTA).input(CHEST).build(output);
+		combination(PRIZE_POTTERY_SHERD).or().input(TERRACOTTA).input(Items.DIAMOND).build(output);
+		combination(SCRAPE_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.AXES).build(output);
+		combination(SHEAF_POTTERY_SHERD).or().input(TERRACOTTA).input(WHEAT).build(output);
+		combination(SHELTER_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.SAPLINGS).build(output);
+		combination(SKULL_POTTERY_SHERD).or().input(TERRACOTTA).input(WITHER_SKELETON_SKULL).build(output);
+		combination(SNORT_POTTERY_SHERD).or().input(TERRACOTTA).input(SNIFFER_EGG).build(output);
+
 		// Miscellaneous
 		combination(NETHER_GOLD_ORE).and().input(GOLD_NUGGET).input(NETHERRACK).build(output);
 		combination(WITHER_SKELETON_SKULL).and().input(BONE).input(COAL).build(output);
@@ -324,33 +351,6 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 		combination(PODZOL).and().input(Items.GRASS_BLOCK).input(Items.SPRUCE_SAPLING).build(output);
 
 		//
-
-		// Sherds
-
-		combination(ANGLER_POTTERY_SHERD).or().input(TERRACOTTA).input(FISHING_ROD).build(output);
-		combination(ARCHER_POTTERY_SHERD).or().input(TERRACOTTA).input(BOW).build(output);
-		combination(ARMS_UP_POTTERY_SHERD).or().input(TERRACOTTA).input(ARMOR_STAND).build(output);
-		combination(BLADE_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.SWORDS).build(output);
-		combination(BREWER_POTTERY_SHERD).or().input(TERRACOTTA).input(GLASS_BOTTLE).build(output);
-		combination(BURN_POTTERY_SHERD).or().input(TERRACOTTA).input(FLINT_AND_STEEL).build(output);
-		combination(DANGER_POTTERY_SHERD).or().input(TERRACOTTA).input(GUNPOWDER).build(output);
-		combination(FLOW_POTTERY_SHERD).or().input(TERRACOTTA).input(FLOW_BANNER_PATTERN).build(output);
-		combination(EXPLORER_POTTERY_SHERD).or().input(TERRACOTTA).input(MAP).build(output);
-		// I think this one depicts an iron golem?
-		combination(FRIEND_POTTERY_SHERD).or().input(TERRACOTTA).input(IRON_BLOCK).build(output);
-		combination(GUSTER_POTTERY_SHERD).or().input(TERRACOTTA).input(GUSTER_BANNER_PATTERN).build(output);
-		combination(HEART_POTTERY_SHERD).or().input(TERRACOTTA).input(BEETROOT).build(output);
-		combination(HEARTBREAK_POTTERY_SHERD).or().input(HEART_POTTERY_SHERD).input(ItemTags.SWORDS).build(output);
-		combination(HOWL_POTTERY_SHERD).or().input(TERRACOTTA).input(BONE).build(output);
-		combination(MINER_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.PICKAXES).build(output);
-		combination(MOURNER_POTTERY_SHERD).or().input(TERRACOTTA).input(SCULK_CATALYST).build(output);
-		combination(PLENTY_POTTERY_SHERD).or().input(TERRACOTTA).input(CHEST).build(output);
-		combination(PRIZE_POTTERY_SHERD).or().input(TERRACOTTA).input(Items.DIAMOND).build(output);
-		combination(SCRAPE_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.AXES).build(output);
-		combination(SHEAF_POTTERY_SHERD).or().input(TERRACOTTA).input(WHEAT).build(output);
-		combination(SHELTER_POTTERY_SHERD).or().input(TERRACOTTA).input(ItemTags.SAPLINGS).build(output);
-		combination(SKULL_POTTERY_SHERD).or().input(TERRACOTTA).input(WITHER_SKELETON_SKULL).build(output);
-		combination(SNORT_POTTERY_SHERD).or().input(TERRACOTTA).input(SNIFFER_EGG).build(output);
 
 		// Trims
 
