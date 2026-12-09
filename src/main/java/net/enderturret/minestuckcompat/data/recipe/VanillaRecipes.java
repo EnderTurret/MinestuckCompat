@@ -184,8 +184,8 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 
 		// Flowers
 		// (We use poppies instead of #small_flowers to dodge potential conflicts.)
-		combination(DANDELION).and().input(POPPY).input(Items.GOLD_INGOT).build(output);
-		combination(POPPY).or().input(FLOWER_POT).input(IRON_INGOT).build(output);
+		combination(DANDELION).and().input(POPPY).input(GOLD_INGOT).build(output);
+		combination(POPPY).or().input(FLOWER_POT).input(BONE_MEAL).build(output);
 		combination(BLUE_ORCHID).and().input(POPPY).input(Tags.Items.DYES_LIGHT_BLUE).build(output);
 		combination(ALLIUM).and().input(POPPY).input(Tags.Items.DYES_PURPLE).build(output);
 		combination(AZURE_BLUET).and().input(POPPY).input(Tags.Items.DYES_WHITE).build(output);
@@ -239,7 +239,7 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 
 		// Resources
 		combination(COPPER_INGOT).or().input(GOLD_INGOT).input(IRON_INGOT).build(output);
-		combination(EMERALD).or().input(AMETHYST_SHARD).input(GLISTERING_MELON_SLICE).build(output);
+		combination(EMERALD).or().input(AMETHYST_SHARD).input(GOLD_INGOT).build(output);
 		combination(LAPIS_LAZULI).or().input(Items.QUARTZ).input(MSItems.WAND).build(output);
 		combination(Items.QUARTZ).or().input(IRON_INGOT).input(NETHERRACK).build(output);
 		combination(HONEY_BLOCK).or().input(SLIME_BLOCK).input(SUGAR).build(output);
@@ -294,7 +294,8 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 		combination(NETHER_SPROUTS).or().input(WARPED_ROOTS).input(SHEARS).build(output);
 		combination(DRAGON_HEAD).and().input(WITHER_SKELETON_SKULL).input(PHANTOM_MEMBRANE).build(output);
 		combination(MILK_BUCKET).and().input(WATER_BUCKET).input(MSItems.CHALK).build(output);
-		combination(PLAYER_HEAD).or().input(ZOMBIE_HEAD).input(MSItems.GAMEBRO_MAGAZINE).build(output);
+		combination(PLAYER_HEAD).or().input(ZOMBIE_HEAD).namedInput(MSItems.GAMEBRO_MAGAZINE).build(output);
+		combination(PLAYER_HEAD).or().input(ZOMBIE_HEAD).namedInput(MSItems.GAMEGRL_MAGAZINE).build(output);
 		combination(CHAINMAIL_HELMET).and().input(IRON_HELMET).input(CHAIN).build(output);
 		combination(CHAINMAIL_CHESTPLATE).and().input(IRON_CHESTPLATE).input(CHAIN).build(output);
 		combination(CHAINMAIL_LEGGINGS).and().input(IRON_LEGGINGS).input(CHAIN).build(output);
@@ -306,7 +307,7 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 		combination(BREEZE_ROD).and().input(WIND_CHARGE).input(BLAZE_ROD).build(output);
 		combination(ARMADILLO_SCUTE).or().input(TURTLE_SCUTE).input(SAND).build(output);
 		combination(TURTLE_SCUTE).or().input(TURTLE_EGG).input(LEATHER).build(output);
-		combination(BEE_NEST).and().input(BEEHIVE).input(HONEYCOMB).build(output);
+		combination(BEE_NEST).and().input(BEEHIVE).input(PAPER).build(output);
 
 		// These recipes are single-handedly making like 3000+ items obtainable.
 		combination(DIRT).and().input(Tags.Items.STONES).input(ItemTags.SAPLINGS).build(output);
