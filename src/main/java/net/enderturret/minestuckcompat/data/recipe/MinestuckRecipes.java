@@ -228,7 +228,7 @@ public final class MinestuckRecipes extends AbstractRecipeProvider {
 		combination(MIND_ASPECT_SAPLING).or().input(Items.DARK_OAK_SAPLING).namedInput(BRAIN_JUICE_BUCKET).build(output);
 		combination(RAGE_ASPECT_SAPLING).or().input(Items.ACACIA_SAPLING).namedInput(Items.GUNPOWDER).build(output);
 		combination(SPACE_ASPECT_SAPLING).or().input(Items.OAK_SAPLING).namedInput(GENERIC_OBJECT).build(output);
-		combination(TIME_ASPECT_SAPLING).or().input(Items.BIRCH_SAPLING).namedInput(Items.CLOCK).build(output);
+		combination(TIME_ASPECT_SAPLING).or().input(SPACE_ASPECT_SAPLING).namedInput(Items.CLOCK).build(output); // Use a space sapling instead of a birch sapling to dodge conflicts with mods that add older birch saplings (e.g., XorStuck).
 		combination(VOID_ASPECT_SAPLING).or().input(Items.MANGROVE_PROPAGULE).namedInput(Items.END_STONE).build(output);
 		combination(FROST_SAPLING).and().input(Items.JUNGLE_SAPLING).namedInput(Items.SNOWBALL).build(output);
 		combination(RAINBOW_SAPLING).and().input(Items.BIRCH_SAPLING).namedInput(WATER_COLORS_BUCKET).build(output);
