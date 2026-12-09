@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-04T21:35:43.312082672	Minestuck Recipes
+// 1.21.1	2026-12-09T18:36:53.776153442	Minestuck Recipes
 b24dabacf1df2fa7c37b02f50368b3ce556a1566 data/minestuck/recipe/combinations/clock_from_redstone.json
 b24dabacf1df2fa7c37b02f50368b3ce556a1566 data/minestuck/recipe/combinations/lightning_rod.json
 b24dabacf1df2fa7c37b02f50368b3ce556a1566 data/minestuck/recipe/grist_costs/coarse_end_stone.json
@@ -178,7 +178,7 @@ bfcef799cac21265127ce1c2b785d33630d06d3b data/minestuckcompat/recipe/combination
 2012f0ded739702e53bf313e0907db5bd8820cd9 data/minestuckcompat/recipe/combinations/minestuck/tall_sandy_grass.json
 1750f084159b50119e5fe7abae33b43159a1e7f1 data/minestuckcompat/recipe/combinations/minestuck/time_aspect_fence_gate.json
 6660e03eeab8f080035431bd6e4ca9e3ea751fb2 data/minestuckcompat/recipe/combinations/minestuck/time_aspect_sapling.json
-2b0b410335def4b5c1460fce639a051a030eab14 data/minestuckcompat/recipe/combinations/minestuck/time_aspect_sapling_from_clock.json
+ae1f16d7bc8d9e2debf837d8607d230335923601 data/minestuckcompat/recipe/combinations/minestuck/time_aspect_sapling_from_clock.json
 51604ab39b0c80eb38d7e89edc02ea967c389675 data/minestuckcompat/recipe/combinations/minestuck/time_aspect_sapling_from_stick.json
 9b2fb03e1dd2b9b8c4378073bb88e5484de40cf6 data/minestuckcompat/recipe/combinations/minestuck/time_aspect_sapling_from_wheat_seeds.json
 9f8681c464f114311972e2e002c7b2c4169c4540 data/minestuckcompat/recipe/combinations/minestuck/time_aspect_stairs.json

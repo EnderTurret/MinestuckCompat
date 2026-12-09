@@ -10,7 +10,7 @@
     "item": "minecraft:terracotta"
   },
   "input2": {
-    "tag": "minecraft:pickaxes"
+    "item": "minecraft:iron_pickaxe"
   },
   "mode": "or",
   "output": "minecraft:miner_pottery_sherd"

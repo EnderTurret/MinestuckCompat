@@ -10,7 +10,7 @@
     "item": "minecraft:terracotta"
   },
   "input2": {
-    "tag": "minecraft:swords"
+    "item": "minecraft:iron_sword"
   },
   "mode": "or",
   "output": "minecraft:blade_pottery_sherd"

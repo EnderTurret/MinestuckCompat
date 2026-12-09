@@ -10,7 +10,7 @@
     "item": "minecraft:terracotta"
   },
   "input2": {
-    "tag": "minecraft:axes"
+    "item": "minecraft:iron_axe"
   },
   "mode": "or",
   "output": "minecraft:scrape_pottery_sherd"

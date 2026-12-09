@@ -14,7 +14,7 @@
   "ingredient": {
     "item": "minecraft:flow_armor_trim_smithing_template"
   },
-  "multiplier": 5.0,
+  "multiplier": 7.0,
   "sources": [
     "minecraft:diamond"
   ]

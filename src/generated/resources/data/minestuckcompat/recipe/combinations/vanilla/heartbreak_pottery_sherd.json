@@ -10,7 +10,7 @@
     "item": "minecraft:heart_pottery_sherd"
   },
   "input2": {
-    "tag": "minecraft:swords"
+    "item": "minecraft:iron_sword"
   },
   "mode": "or",
   "output": "minecraft:heartbreak_pottery_sherd"
