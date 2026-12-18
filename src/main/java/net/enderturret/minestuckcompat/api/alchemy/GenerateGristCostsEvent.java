@@ -12,8 +12,8 @@ import net.neoforged.bus.api.Event;
 /**
  * Fired during the {@link GristCostGenerator}'s lifecycle, allowing mods to respond to the generator's state.
  * @author EnderTurret
- * @see Pre GenerateGristCostsEvent.Pre
- * @see Post GenerateGristCostsEvent.Post
+ * @see Pre
+ * @see Post
  * @see RegisterGristCostProvidersEvent
  */
 public sealed abstract class GenerateGristCostsEvent extends Event {
