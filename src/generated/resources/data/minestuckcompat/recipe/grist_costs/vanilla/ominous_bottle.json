@@ -3,6 +3,10 @@
     {
       "type": "minestuckcompat:config",
       "modid": "minecraft"
+    },
+    {
+      "type": "minestuckcompat:config",
+      "option": "enableDangerousGristCosts"
     }
   ],
   "type": "minestuck:source_grist_cost",
