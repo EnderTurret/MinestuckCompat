@@ -34,6 +34,7 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 	protected void buildRecipes(RecipeOutput _recipeOutput) {
 		final RecipeOutput output = new RenamingRecipeOutput(_recipeOutput, MinestuckCompat.MOD_ID, "vanilla")
 				.withConditions(new ConfigCondition("minecraft"));
+		final RecipeOutput dangerous = output.withConditions(new ConfigCondition("enableDangerousGristCosts", ""));
 
 		// Minestuck doesn't seem to understand smithing recipes, despite having an interpreter for them.
 		// I suspect it's some kind of circular dependency from the smithing template.
@@ -47,11 +48,11 @@ public final class VanillaRecipes extends AbstractRecipeProvider {
 		sourceGristCost(NETHERITE_LEGGINGS).source(DIAMOND_LEGGINGS).source(NETHERITE_INGOT).build(output);
 		sourceGristCost(NETHERITE_BOOTS).source(DIAMOND_BOOTS).source(NETHERITE_INGOT).build(output);
 
-		gristCost(GOAT_HORN).grist(CAULK, 5).grist(MERCURY, 10).build(output);
-		gristCost(HEAVY_CORE).grist(BUILD, 96).grist(RUST, 144).build(output);
-		gristCost(TRIAL_KEY).grist(SHALE, 9).grist(TAR, 48).build(output);
-		sourceGristCost(OMINOUS_BOTTLE).grist(TAR, 16).source(GLASS_BOTTLE).build(output);
-		sourceGristCost(OMINOUS_TRIAL_KEY).source(OMINOUS_BOTTLE).source(TRIAL_KEY).build(output);
+		gristCost(GOAT_HORN).grist(CAULK, 5).grist(MERCURY, 10).build(dangerous);
+		gristCost(HEAVY_CORE).grist(BUILD, 96).grist(RUST, 144).build(dangerous);
+		gristCost(TRIAL_KEY).grist(SHALE, 9).grist(TAR, 48).build(dangerous);
+		sourceGristCost(OMINOUS_BOTTLE).grist(TAR, 16).source(GLASS_BOTTLE).build(dangerous);
+		sourceGristCost(OMINOUS_TRIAL_KEY).source(OMINOUS_BOTTLE).source(TRIAL_KEY).build(dangerous);
 
 		// Balm adds some of these to the c:stones tag, which gives them explicit grist costs.
 		gristCost(INFESTED_STONE).grist(BUILD, 2).build(output.withConditions(not(modLoaded("balm"))));
