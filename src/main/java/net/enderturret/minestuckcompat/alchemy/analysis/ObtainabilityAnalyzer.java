@@ -41,6 +41,7 @@ import net.minecraft.world.item.crafting.RecipeManager;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.common.conditions.ConditionalOps;
 import net.neoforged.neoforge.common.conditions.ICondition;
+import net.neoforged.neoforge.common.conditions.WithConditions;
 
 import net.enderturret.minestuckcompat.MinestuckCompat;
 import net.enderturret.minestuckcompat.MinestuckCompatConfig;
@@ -183,11 +184,12 @@ public final class ObtainabilityAnalyzer {
 
 		sources.addAll(BuiltinRecipeList.parseResource(resourceManager, "minestuck", RecipeGeneratedCostHandler.PATH,
 				MinestuckCompatConfig.common().useExtraStuckInterpreters.getAsBoolean() ? null : "extrastuck",
-				json -> MixinHooks.CONDITIONAL_SOURCE_ENTRY_LIST.parse(ops, json)
+				json -> RecipeGeneratedCostHandler.SourceEntry.OPTIONAL_ENTRY_LIST_CODEC.parse(ops, json)
 				.getOrThrow(RuntimeException::new)
 				.stream()
 				.filter(Optional::isPresent)
 				.map(Optional::get)
+				.map(WithConditions::carrier)
 				.toList()));
 
 		final Map<Recipe<?>, RecipeInterpreter> ret = new HashMap<>();

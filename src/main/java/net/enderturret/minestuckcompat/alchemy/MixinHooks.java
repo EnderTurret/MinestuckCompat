@@ -6,7 +6,6 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
-import java.util.Optional;
 import java.util.Set;
 import java.util.TreeMap;
 import java.util.function.Predicate;
@@ -17,7 +16,6 @@ import org.slf4j.event.Level;
 
 import com.google.common.collect.Interner;
 import com.google.common.collect.Interners;
-import com.mojang.serialization.Codec;
 import com.mraof.minestuck.alchemy.recipe.RegularCombinationRecipe;
 import com.mraof.minestuck.alchemy.recipe.generator.recipe.RecipeGeneratedCostHandler;
 import com.mraof.minestuck.alchemy.recipe.generator.recipe.RecipeGeneratedCostHandler.SourceEntry;
@@ -46,7 +44,6 @@ import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
-import net.neoforged.neoforge.common.conditions.ConditionalOps;
 
 import net.enderturret.minestuckcompat.MinestuckCompat;
 import net.enderturret.minestuckcompat.MinestuckCompatConfig;
@@ -59,9 +56,6 @@ import net.enderturret.minestuckcompat.mixin.feature.outside_grist_costs.Generat
  */
 @Internal
 public final class MixinHooks {
-
-	public static final Codec<Optional<SourceEntry>> CONDITIONAL_SOURCE_ENTRY = ConditionalOps.createConditionalCodec(SourceEntry.CODEC);
-	public static final Codec<List<Optional<SourceEntry>>> CONDITIONAL_SOURCE_ENTRY_LIST = CONDITIONAL_SOURCE_ENTRY.listOf();
 
 	private static Interner<GristSet.Immutable> IMMUTABLE_GRIST_SET_INTERNER;
 

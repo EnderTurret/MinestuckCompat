@@ -65,7 +65,7 @@ issueTrackerURL="https://github.com/EnderTurret/MinestuckCompat/issues"
 [[dependencies.minestuckcompat]]
     modId="minestuck"
     type="required"
-    versionRange="[1.21.1-1.13.1.0,)"
+    versionRange="[1.21.1-1.14.2.0,)"
     ordering="AFTER"
     side="BOTH"
 
