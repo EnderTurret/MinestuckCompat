@@ -56,7 +56,8 @@ public final class MinestuckCompatConfig {
 				"These costs are disabled by default, but when enabled define costs for:",
 				"- Action Claws",
 				"- Allweddol",
-				"- Magic Cueball"
+				"- Magic Cueball",
+				"- Vanilla items: Goat Horn, Heavy Core, Trial Key, Ominous Bottle, Ominous Trial Key"
 				).define("enableDangerousGristCosts", false);
 
 		dumpGristlessItems = builder.comment(
